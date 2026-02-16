@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">lab8_DZ_Recipe Catalog</string>
+    <string name="eda1">Pizza</string>
+    <string name="eda2">Sushi</string>
+    <string name="eda3">Pasta</string>
+    <string name="eda4">Tiramicu</string>
+    <string name="eda5">Borsh</string>
+    <string name="eda6">myaso</string>
+    <string name="eda7">Pure</string>
+    <string name="eda8">Riba</string>
+    <string name="eda9">Nagetsi</string>
+    <string name="eda10">Burger</string>
+
+    <string name="eda1_description">Традиционная итальянская лепёшка с сыром, соусом и разнообразными начинками.</string>
+    <string name="eda2_description">Японское блюдо из риса с рыбой, морепродуктами или овощами..</string>
+    <string name="eda3_description">Итальянские макаронные изделия с соусами на любой вкус.</string>
+    <string name="eda4_description">Нежный итальянский десерт с кофе и кремом маскарпоне.</string>
+    <string name="eda5_description">Сытный суп на мясном бульоне со свёклой и овощами.</string>
+    <string name="eda6_description">Запечённое мясо с луком, соусом и сырной корочкой.</string>
+    <string name="eda7_description">Нежный картофель, взбитый со сливочным маслом и молоком.</string>
+    <string name="eda8_description">Рыба, обжаренная до золотистой корочки, сочная внутри.</string>
+    <string name="eda9_description">Кусочки куриного филе в хрустящей панировке.</string>
+    <string name="eda10_description">Булочка с сочной котлетой, овощами и соусом.</string>
+
+
+</resources>
